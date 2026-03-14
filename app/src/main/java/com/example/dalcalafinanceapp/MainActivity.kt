@@ -68,7 +68,7 @@ fun HomeScreen(innerPadding: PaddingValues) {
                         modifier = Modifier
                             .size(48.dp)
                             .clip(CircleShape)
-                            .background(Color(0xFFE0E0E0)),
+                            .background(Color(0xFFF5EDE3)),
                         contentAlignment = Alignment.Center
                     ) {
                         Icon(
